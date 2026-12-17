@@ -1,3 +1,6 @@
+## 🚀 Live Project
+
+[Click here to open SeatWise](https://manikanta-068.github.io/SeatWise/)
 # SeatWise – Smart Examination Seating & Hall Allocation System
 
 A full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) web application for managing examination halls, detecting timetable conflicts, automating department-separated seat allocation, visually reviewing/swapping seats, and issuing student hall tickets.
